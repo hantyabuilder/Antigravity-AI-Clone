@@ -1,0 +1,27 @@
+[package]
+name = "agent_orchestrator"
+description = "Hierarchical multi-agent planner, Task DAG scheduler, parallel specialist sub-agents, self-correction compiler loop, and AGENTS.md memory."
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+rust-version.workspace = true
+
+[dependencies]
+browser_subagent.workspace = true
+codebase_intelligence.workspace = true
+git_vcs_engine.workspace = true
+llm_router.workspace = true
+lsp_client.workspace = true
+mcp_ecosystem.workspace = true
+petgraph.workspace = true
+security_sandbox.workspace = true
+serde.workspace = true
+serde_json.workspace = true
+telemetry_replay.workspace = true
+terminal_pty.workspace = true
+thiserror.workspace = true
+tokio.workspace = true
+tracing.workspace = true
+
+[lints]
+workspace = true

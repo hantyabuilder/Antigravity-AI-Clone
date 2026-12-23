@@ -1,0 +1,19 @@
+[package]
+name = "llm_router"
+description = "Multi-model router supporting local llama.cpp (GBNF grammars + id_slot KV-cache affinity) plus Anthropic, OpenAI, and Gemini APIs."
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+rust-version.workspace = true
+
+[dependencies]
+reqwest.workspace = true
+serde.workspace = true
+serde_json.workspace = true
+telemetry_replay.workspace = true
+thiserror.workspace = true
+tokio.workspace = true
+tracing.workspace = true
+
+[lints]
+workspace = true

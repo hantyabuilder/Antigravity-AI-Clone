@@ -1,0 +1,6 @@
+{
+  "name": "Antigravity Standalone",
+  "description": "Pure-Rust 12-crate workspace scaffold generator and interactive blueprint explorer for Antigravity Standalone (1,800 Rust 2024 source files).",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

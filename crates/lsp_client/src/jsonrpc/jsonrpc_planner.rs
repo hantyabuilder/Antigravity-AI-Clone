@@ -1,0 +1,29 @@
+//! Module lsp_client::jsonrpc::jsonrpc_planner.
+//! Domain responsibility: automated standalone runtime component.
+
+use serde::{Deserialize, Serialize};
+
+#[derive(Debug, Clone, PartialEq, Eq, Serialize, Deserialize)]
+pub struct JsonrpcPlannerConfig {
+    pub enabled: bool,
+    pub max_capacity: usize,
+}
+
+impl Default for JsonrpcPlannerConfig {
+    fn default() -> Self {
+        Self { enabled: true, max_capacity: 1024 }
+    }
+}
+
+#[derive(Debug, Clone)]
+pub struct JsonrpcPlannerUnit {
+    config: JsonrpcPlannerConfig,
+    active: bool,
+}
+
+impl JsonrpcPlannerUnit {
+    #[must_use]
+    pub const fn new(config: JsonrpcPlannerConfig) -> Self {
+        Self { active: config.enabled, config }
+    }
+}
